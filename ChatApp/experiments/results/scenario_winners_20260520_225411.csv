@@ -1,0 +1,5 @@
+scenario,level,weak_dimension,winner_policy,avg_score,improvement,unique_ratio,avg_target_distance,low_score_rate
+cold_beginner_pron,Beginner,pronunciation,baseline_0.30_1.2,49.9625,4.1333,1.0,30.0865,0.0
+struggling_beginner,Beginner,pronunciation,baseline_0.30_1.2,57.7438,-14.4083,1.0,23.9125,0.0625
+intermediate_meter,Intermediate,meter,low_explore,31.4937,6.125,1.0,42.3666,0.5
+pro_confidence,Pro,confidence,baseline_0.30_1.2,43.7625,4.0583,1.0,34.6597,0.25

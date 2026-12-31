@@ -1,0 +1,10 @@
+streamlit
+google-generativeai
+requests
+scikit-learn
+librosa
+numpy
+pandas
+plotly
+soundfile
+PyYAML>=6.0.1

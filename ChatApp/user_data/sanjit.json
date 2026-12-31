@@ -1,0 +1,91 @@
+{
+  "user_id": "sanjit",
+  "attempts": [
+    {
+      "timestamp": "2026-05-24T12:53:55",
+      "record_id": "sp008-000453_YS_06",
+      "overall_score": 0.0,
+      "pronunciation_score": 0.0,
+      "meter_score": 0.0,
+      "confidence_score": 0.0,
+      "level": "Beginner",
+      "weak_dimension": "pronunciation",
+      "meter_applied": false,
+      "used_stt_fallback": false
+    },
+    {
+      "timestamp": "2026-05-24T13:13:36",
+      "record_id": "sp008-000453_YS_06",
+      "overall_score": 11.7,
+      "pronunciation_score": 12.9,
+      "meter_score": 0.0,
+      "confidence_score": 8.7,
+      "level": "Beginner",
+      "weak_dimension": "confidence",
+      "meter_applied": false,
+      "used_stt_fallback": false
+    },
+    {
+      "timestamp": "2026-05-24T13:13:49",
+      "record_id": "sp008-002148_Yugavatara_02",
+      "overall_score": 84.5,
+      "pronunciation_score": 88.0,
+      "meter_score": 0.0,
+      "confidence_score": 60.1,
+      "level": "Pro",
+      "weak_dimension": "confidence",
+      "meter_applied": false,
+      "used_stt_fallback": false
+    },
+    {
+      "timestamp": "2026-05-24T13:14:01",
+      "record_id": "sp008-001251_YS_27",
+      "overall_score": 81.8,
+      "pronunciation_score": 85.7,
+      "meter_score": 0.0,
+      "confidence_score": 54.3,
+      "level": "Pro",
+      "weak_dimension": "confidence",
+      "meter_applied": false,
+      "used_stt_fallback": false
+    },
+    {
+      "timestamp": "2026-05-24T13:14:13",
+      "record_id": "sp008-001058_YS_22",
+      "overall_score": 78.8,
+      "pronunciation_score": 82.8,
+      "meter_score": 0.0,
+      "confidence_score": 52.2,
+      "level": "Intermediate",
+      "weak_dimension": "confidence",
+      "meter_applied": false,
+      "used_stt_fallback": false
+    },
+    {
+      "timestamp": "2026-05-24T13:14:25",
+      "record_id": "sp008-000493_YS_07",
+      "overall_score": 88.6,
+      "pronunciation_score": 90.0,
+      "meter_score": 0.0,
+      "confidence_score": 84.0,
+      "level": "Pro",
+      "weak_dimension": "confidence",
+      "meter_applied": false,
+      "used_stt_fallback": false
+    }
+  ],
+  "q_values": {
+    "sp008-000453_YS_06": 5.005,
+    "sp008-002148_Yugavatara_02": 17.0,
+    "sp008-001251_YS_27": 17.0,
+    "sp008-001058_YS_22": 17.0,
+    "sp008-000493_YS_07": 17.0
+  },
+  "selection_counts": {
+    "sp008-000453_YS_06": 2,
+    "sp008-002148_Yugavatara_02": 1,
+    "sp008-001251_YS_27": 1,
+    "sp008-001058_YS_22": 1,
+    "sp008-000493_YS_07": 1
+  }
+}
